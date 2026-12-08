@@ -1,3 +1,4 @@
+
 # 19CS416-CS-Ex-3-Linux-Commands
 
 **Linux** is an open-source operating system, and its kernel is the heart of the OS, facilitating communication between hardware and software. One of the key advantages of Linux is its customizability; developers can modify the Linux kernel to create their own tailored operating systems.
@@ -17,6 +18,10 @@ ls
 
 **Output:**
 
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/b21f15c0-0152-4b0c-b54b-90dc3b00527f" />
+
+
+
 ### 2. `pwd` Command
 
 The `pwd` command displays the location of the current working directory.
@@ -27,6 +32,9 @@ pwd
 ```
 
 **Output:**
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/85235db6-9da3-4b86-9f04-d0f5da1d8f31" />
+
 
 ### 3. `mkdir` Command
 
@@ -39,6 +47,11 @@ mkdir <directory_name>
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/a3524997-5e76-4c16-9332-3b7971eb81bf" />
+
+
+
 ### 4. `rmdir` Command
 
 The `rmdir` command is used to delete a directory.
@@ -49,6 +62,11 @@ rmdir <directory_name>
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/dad5df7b-db7b-4d9e-946b-b65cced80470" />
+
+
 
 ### 5. `cd` Command
 
@@ -61,6 +79,11 @@ cd <directory_name>
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/f9c2deac-ace2-4b49-9d83-d94e31db948d" />
+
+
+
 ### 6. `cat` Command
 
 The `cat` command is used to create, display, and concatenate files.
@@ -71,6 +94,11 @@ cat [OPTION]... [FILE]...
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/a33fa6a6-72b2-49ef-8fa3-2c7c69cff839" />
+
+
 
 ### 7. `cp` Command
 
@@ -83,6 +111,12 @@ cp <source_file> <destination_file>
 
 **Output:**
 
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/51a0430b-d4ce-4506-bc9e-37d3e897c8e4" />
+
+
+
 ### 8. `gedit` Command
 
 `gedit` is a general-purpose text editor used to create and edit text files.
@@ -93,6 +127,9 @@ gedit <file_name>
 ```
 
 **Output:**
+
+<img width="957" height="1017" alt="Screenshot 2026-12-03 143732" src="https://github.com/user-attachments/assets/97781f3d-7e27-485a-82dc-4cba25318718" />
+
 
 ### 9. `su` Command
 
@@ -105,6 +142,10 @@ su <username>
 
 **Output:**
 
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/7c29062c-38fb-40d8-9342-091f879717d6" />
+
+
+
 ### 10. `mv` Command
 
 The `mv` command is used to move a file or directory from one location to another.
@@ -115,6 +156,9 @@ mv <file_name> <directory_path>
 ```
 
 **Output:**
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/ea098c3b-504d-4def-9023-3d750bea8ad5" />
+
 
 ### 11. `rename` Command
 
@@ -127,6 +171,10 @@ rename 's/old-name/new-name/' <files>
 
 **Output:**
 
+<img width="957" height="1017" alt="Screenshot 2026-12-08 083144" src="https://github.com/user-attachments/assets/1de1382f-8628-4a8c-b640-fb0b4c6ea104" />
+
+
+
 ### 12. `head` Command
 
 The `head` command displays the first 10 lines of a file.
@@ -137,6 +185,11 @@ head <file_name>
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/03ec1814-b32d-4092-829c-5540c5ccd45f" />
+
+
 
 ### 13. `tail` Command
 
@@ -149,6 +202,13 @@ tail <file_name>
 
 **Output:**
 
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/b4fdfd61-a1d7-4f3b-834d-d07b9d5fcce4" />
+
+
+
+
 ### 14. `id` Command
 
 The `id` command displays the user ID (UID) and group ID (GID).
@@ -159,6 +219,11 @@ id
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/ddb2f7df-9393-4fad-a676-b4159191119e" />
+
+
 
 ### 15. `grep` Command
 
@@ -171,6 +236,11 @@ command | grep <search_word>
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/306751b2-662a-4bc6-9ec5-9ac742038f3e" />
+
+
+
 ### 16. `tr` Command
 
 The `tr` command is used to translate or delete characters.
@@ -181,6 +251,11 @@ command | tr <old> <new>
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084500" src="https://github.com/user-attachments/assets/4011dc82-0b21-43fa-bf21-363f98a56e78" />
+
+
 
 ### 17. `chmod` Command
 
@@ -193,6 +268,12 @@ chmod <options> <permissions> <file_name>
 
 **Output:**
 
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085005" src="https://github.com/user-attachments/assets/ebe574fe-cc41-4deb-88a5-acc5eecc6943" />
+
+
+
 ### 18. `tar` Command
 
 The `tar` command is used to create or extract archive files.
@@ -203,6 +284,11 @@ tar [options] [archive-file] [files_to_archive]
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085005" src="https://github.com/user-attachments/assets/e4cd4297-4946-4c7a-abfb-9d1bb5345857" />
+
+
 
 ### 19. `chown` Command
 
@@ -215,6 +301,10 @@ chown <owner_name> <file_name>
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085005" src="https://github.com/user-attachments/assets/df204c89-d691-45f6-9add-cee1a27677cd" />
+
+
 ### 20. `make` Command
 
 The `make` command is used to build and maintain groups of programs.
@@ -226,6 +316,11 @@ make [-f makefile] [options] [targets]
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084944" src="https://github.com/user-attachments/assets/5e4b3c0a-bc88-41b9-a1a9-cba39135978f" />
+
+
+
 ### 21. `ifconfig` Command
 
 The `ifconfig` command is used to configure network interfaces.
@@ -236,6 +331,10 @@ ifconfig [options] [interface]
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 084944" src="https://github.com/user-attachments/assets/490d2e3a-f5b7-4eec-a605-627f3136a1ef" />
+
 
 ### 22. `chmod 777` Command
 
@@ -249,6 +348,14 @@ chmod -R 777 /path/to/file/or/folder
 
 **Output:**
 
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/ac9bda75-7ef3-4109-9fd9-e3e9a1c3d0ac" />
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/51d57934-1601-4951-92d4-981991587e00" />
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/2049b82a-5fd0-4a70-a9df-82e0648905b4" />
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/3b4d2d4e-88af-47f7-8d64-e2f3d387006b" />
+
+
+
+
 ### 23. `host` Command
 
 The `host` command is used to display the IP address for a given domain name.
@@ -259,6 +366,12 @@ host <domain_name> or <ip_address>
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/68213caf-415e-477d-8881-25e50182103a" />
+
+
+
 
 ### 24. `gzip` Command
 
@@ -271,6 +384,11 @@ gzip <file1> <file2> <file3>...
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/68213caf-415e-477d-8881-25e50182103a" />
+
+
+
 ### 25. `sort` Command
 
 The `sort` command is used to sort the contents of a file alphabetically.
@@ -281,6 +399,11 @@ sort <file_name>
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/68213caf-415e-477d-8881-25e50182103a" />
+
+
 
 ### 26. `cal` Command
 
@@ -293,6 +416,11 @@ cal
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085243" src="https://github.com/user-attachments/assets/68213caf-415e-477d-8881-25e50182103a" />
+
+
+
 ### 27. `clear` Command
 
 The `clear` command clears the terminal screen.
@@ -303,6 +431,11 @@ clear
 ```
 
 **Output:**
+
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085402" src="https://github.com/user-attachments/assets/06588ba2-e310-454f-a38d-be82f17a3552" />
+
+
 
 ### 28. `mail` Command
 
@@ -315,6 +448,10 @@ mail
 
 **Output:**
 
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085402" src="https://github.com/user-attachments/assets/06588ba2-e310-454f-a38d-be82f17a3552" />
+
+
 ### 29. `df` Command
 
 The `df` command displays the disk space usage of file systems.
@@ -325,6 +462,9 @@ df
 ```
 
 **Output:**
+
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085402" src="https://github.com/user-attachments/assets/06588ba2-e310-454f-a38d-be82f17a3552" />
+
 
 ### 30. `find` Command
 
@@ -337,4 +477,10 @@ find <directory> -name <file_name>
 
 **Output:**
 
+<img width="957" height="1017" alt="Screenshot 2026-12-08 085402" src="https://github.com/user-attachments/assets/06588ba2-e310-454f-a38d-be82f17a3552" />
+
+
 ## Result
+
+
+successfully implementd basic linux commands
